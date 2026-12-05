@@ -1,0 +1,25 @@
+# Raw datasets and large local artifacts
+data/
+*.zip
+*.parquet
+*.csv
+!docs/*.csv
+
+# Workspaces, caches, logs
+.mimocode/
+.playwright-mcp/
+.pytest_cache/
+__pycache__/
+*.pyc
+catboost_info/
+*.bak.*
+~$*
+*.tmp
+
+# Diploma report, slides, and personal academic/advisor notes (kept local only)
+Отчет по диплому/
+docs/сообщение_научруку_черновик.md
+docs/предварительный_план_по_работам_Григоряна.md
+docs/математика_survival.md
+docs/математика_карточки_QA.md
+docs/solution.py

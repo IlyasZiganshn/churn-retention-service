@@ -1,0 +1,9 @@
+﻿variant,dropped_group,n_features,cindex,delta_vs_all
+all,,20,0.7973,0.0
+no_base_stats,"tx_count,tx_mean,tx_std,tx_per_day,active_span_days",15,0.6016,0.1957
+no_amount_logs,"log_tx_sum,log_tx_abs_sum,log_tx_max,log_tx_min,log_tx_sum_far",15,0.7387,0.0586
+no_mcc,mcc_unique,19,0.8203,-0.023
+no_recency,days_since_last,19,0.6116,0.1857
+no_windows,"tx_count_last30,tx_count_prev30,tx_count_far,log_sum_last30,log_sum_prev30",15,0.6537,0.1436
+no_trends,"log_sum_trend_30_60,count_trend_30_60",18,0.548,0.2493
+no_client,"customer_age,employee_count_ord,bankemplstatus",20,0.7973,0.0
